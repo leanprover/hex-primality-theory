@@ -9,7 +9,7 @@ leanOptions = [
 [[require]]
 name = "HexPrimality"
 git = "https://github.com/leanprover/hex-primality.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "mathlib"
